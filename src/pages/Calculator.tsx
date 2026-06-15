@@ -131,7 +131,7 @@ const Calculator = () => {
         </p>
 
         <div className="max-w-3xl mx-auto">
-          <Accordion type="multiple" className="space-y-3">
+          <Accordion type="multiple" className="w-full">
             {serviceCategories.map((cat) => {
               const catSelected = cat.options.filter((o) => selected.has(o.id)).length;
               return (
